@@ -1,2 +1,0 @@
-Put your 3D model here, named part.glb (or change model.src in data/content.js).
-See README.md → "Exporting a .glb from SolidWorks".
